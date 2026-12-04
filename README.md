@@ -27,6 +27,9 @@
 | Pluralsight: Jakarta EE 10 Messaging with RabbitMQ | [<img src="certificate-pluralsight-rabbitmq.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-rabbitmq.jpg) |
 | Pluralsight: Preparing Docker Apps For Production | [<img src="certificate-pluralsight-devops.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-devops.jpg) |
 | Pluralsight: Hashicorp Certified Vault Associate - Getting Started | [<img src="certificate-pluralsight-hashivault.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-hashivault.jpg) |
+| Pluralsight: Wiz Deployment and Configuration | [<img src="certificate-pluralsight-wiz.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-wiz.jpg) |
+| Pluralsight: Vulnerability Management with Wiz | [<img src="certificate-pluralsight-wiz-vuln.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-wiz-vuln.jpg) |
+| Pluralsight: Identity, Secrets, and Risk Detection with Wiz | [<img src="certificate-pluralsight-wiz-identity.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-wiz-identity.jpg) |
 
 
 <br>
