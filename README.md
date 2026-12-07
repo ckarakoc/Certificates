@@ -30,6 +30,7 @@
 | Pluralsight: Wiz Deployment and Configuration | [<img src="certificate-pluralsight-wiz.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-wiz.jpg) |
 | Pluralsight: Vulnerability Management with Wiz | [<img src="certificate-pluralsight-wiz-vuln.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-wiz-vuln.jpg) |
 | Pluralsight: Identity, Secrets, and Risk Detection with Wiz | [<img src="certificate-pluralsight-wiz-identity.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-wiz-identity.jpg) |
+| Pluralsight: Go Fundamentals | [<img src="certificate-pluralsight-go.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-go.jpg) |
 
 
 <br>
