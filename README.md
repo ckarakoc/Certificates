@@ -31,6 +31,9 @@
 | Pluralsight: Vulnerability Management with Wiz | [<img src="certificate-pluralsight-wiz-vuln.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-wiz-vuln.jpg) |
 | Pluralsight: Identity, Secrets, and Risk Detection with Wiz | [<img src="certificate-pluralsight-wiz-identity.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-wiz-identity.jpg) |
 | Pluralsight: Go Fundamentals | [<img src="certificate-pluralsight-go.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-go.jpg) |
+| Pluralsight: Introduction to Claude | [<img src="certificate-pluralsight-claude.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-claude.jpg) |
+| Pluralsight: Introduction to Claude Code | [<img src="certificate-pluralsight-claude-code.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-claude-code.jpg) |
+| Pluralsight: AI Ready - Claude Code in Practice | [<img src="certificate-pluralsight-claude-code-practice.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-claude-code-practice.jpg) |
 
 
 <br>
