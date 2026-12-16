@@ -35,6 +35,7 @@
 | Pluralsight: Introduction to Claude Code | [<img src="certificate-pluralsight-claude-code.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-claude-code.jpg) |
 | Pluralsight: AI Ready - Claude Code in Practice | [<img src="certificate-pluralsight-claude-code-practice.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-claude-code-practice.jpg) |
 | Pluralsight: AI for Playwright Testing | [<img src="certificate-pluralsight-playwright-ai.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-playwright-ai.jpg) |
+| Pluralsight: Explore Elasticsearch Data with Kibana Discover | [<img src="certificate-pluralsight-elasticsearch-kibana-discover.jpg" width="100">](https://raw.githubusercontent.com/ckarakoc/Certificates/refs/heads/master/certificate-pluralsight-elasticsearch-kibana-discover.jpg) |
 
 
 <br>
